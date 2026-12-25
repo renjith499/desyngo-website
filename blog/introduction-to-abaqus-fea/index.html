@@ -24,8 +24,7 @@
 }
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/engineering-pages.css">
 <style>
   :root{
     --ink:#0E2340;
@@ -295,9 +294,35 @@
     *{ transition:none !important; }
   }
 </style>
-</head>
-<body>
+<style>
+:root{--ink:#192b37;--ink-2:#223948;--paper:#ffffff;--paper-2:#f4f5f5;--steel:#42515a;--steel-soft:#60717a;--line:#b8c3c9;--c-blue:#295774;--c-green:#3a6b5b;--c-yellow:#dfc07c;--c-red:#963d42}
+body{background:#fff;color:#192b37;font-family:Georgia,serif}
+h1,h2,h3,.display{font-family:Georgia,serif}
+.mono{font-family:Arial,sans-serif}
+.grid-bg{background-image:none}
+.hero{background:#fff;color:#192b37}
+.site-header a{color:#192b37;font-family:Arial,sans-serif}
+.site-header .brand{font-family:Georgia,serif}
+h1.title,h1.title em{color:#192b37;background:none;-webkit-text-fill-color:currentColor;font-weight:400}
+.lede{color:#42515a}
+.tag{font-size:.8rem}
+.tag .dot{display:none}
+.rig{background:#f4f5f5;border:1px solid #d4dadd}
+.rig-stage-label{color:#42515a}
+.rig-btns button{color:#192b37;background:white;border-color:#899ba5;font-family:Arial,sans-serif;font-size:.9rem}
+.rig-btns button:hover,.rig-btns button.active{background:#192b37;color:white;border-color:#192b37}
+.sheet-tag,.rig-head,.rig-caption,.step p,.step .sht,.app .mono,.panel .mono{font-size:.875rem}
 
+footer{color:#fff} footer a{color:#efcfaa}
+</style>
+</head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><nav class="container" aria-label="Main navigation">
+<a class="brand" href="/">Desyngo<span>CAE Solutions LLP</span></a>
+<div class="nav-links"><a href="/services/structural-analysis-fea/">Engineering</a><a href="/training/abaqus/">Training</a><a href="/blog/">Journal</a><a href="https://tools.desyngo.com">Tools</a><a href="/#contact">Contact</a></div>
+</nav></header>
+
+<main id="main">
 <section class="hero grid-bg">
   <div class="hero-inner">
     <span class="tag"><span class="dot"></span>LECTURE NOTES &middot; SHEET 00 OF 06</span>
@@ -456,6 +481,7 @@
   </div>
 </section>
 
+</main>
 <footer class="grid-bg" style="background:var(--ink);">
   Introduction to Abaqus &amp; Finite Element Analysis &mdash; Lecture Notes
   <p>Need help with meshing or running a model? <a href="../../training/abaqus/">Explore hands-on Abaqus training for engineering students</a>.</p>
